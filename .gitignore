@@ -1,0 +1,10 @@
+# Credenciais e tokens — NUNCA commite estes arquivos.
+# Eles dão acesso de upload ao seu canal.
+client_secret*.json
+credentials.json
+token.json
+.env
+
+# Python
+__pycache__/
+*.pyc
